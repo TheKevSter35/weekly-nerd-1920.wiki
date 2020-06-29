@@ -1,3 +1,6 @@
+# Service worker
+During PWA for me it was difficult to understand what Service worker is. So i did some research te better understand service worker
+
 ## What is service worker
 
 Service worker is a programmable network proxy, allowing you to control how network requests from your page are handled. Like native apps they cache stuff first and than go to the network (This pattern is called offline first. ) so if you go offline you can still use the app that is cached.
