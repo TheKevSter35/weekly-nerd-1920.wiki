@@ -1,0 +1,29 @@
+
+
+## What is Web Design
+
+Web design encompasses many skills and disciplines in the production and maintenance of websites. Areas of web design include web graphic design, interface design, code, user experience design; and SEO (search engine optimization).
+
+## What is Graphic Design?
+
+Graphic design is the process of visual communication and problem-solving using one or more of typography, photography, and illustration.
+
+There is already a big different. Web design is more technical because we used the web all the benefits that it can over. For testing your design is for web design also easier (even the setup stage is a lot work first). You can give a URL to the client and they can test it. And if you need to update it is a lot easier and faster than redraw your work as a visual designer.
+
+But visual designers can make really cool visual stuff. And design one a lot faster than a web designer.
+
+## Interaction
+
+But can you click on a paper. And if I click this what happened?. Interaction in your design makes the website also a lot better if it fits the case. Also, adding nonsense can make the user stay a lot long.
+
+Because we are using the web. Your website must work before designing everything. For example in the meesterproef me and my team focused first on the core idea and content before we design the website because that is the most important part of the website. The Designing part also takes a lot of time. But the designing was for my project also important. It can make or break your website. if it doesn't look great.
+
+So what is better Web Design or Graphic Design
+
+It depends. For me as a CMD student i have learned both even if my visual skills is not that great. But that helps me to be a better designer. It thinks they can learn from each other than you can make an amazing product.
+
+The best way is make/design something. Test if it works the go on. The important part from this your user can interact with your product with little to no problems. Then you can see if your flow is good or not.
+
+
+### source
+https://medium.com/mockplus/web-design-vs-graphic-design-whats-the-difference-4d96393fb5c9
