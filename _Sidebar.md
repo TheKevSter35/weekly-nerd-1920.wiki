@@ -1,4 +1,5 @@
 ### Weekly nerd: Lectures/Workshops
+[Weekly nerd: the cascade, specificity, and inheritance](https://github.com/TheKevSter35/weekly-nerd-1920/wiki/1.-Weekly-nerd--CSS:-the-cascade,-specificity,-and-inheritance)
 
 [Weekly nerd: Hidde de Vries CSS expert by W3C](https://github.com/TheKevSter35/weekly-nerd-1920/wiki/2.-Weekly-nerd--Hidde-de-Vries-CSS-expert-by-W3C)
 
@@ -6,9 +7,9 @@
 
 [Weekly nerd: Sanne Live coding and microinteraction](https://github.com/TheKevSter35/weekly-nerd-1920/wiki/4.-Sanne-Live-coding-and-microinteraction)
 
+
 ### Weekly nerd: Articles
 
-[ CSS: the cascade, specificity, and inheritance](https://github.com/TheKevSter35/weekly-nerd-1920/wiki/1.-Weekly-nerd--CSS:-the-cascade,-specificity,-and-inheritance)
 
 [Client side Vs. Server side Rendering: What to choose when?](https://github.com/TheKevSter35/weekly-nerd-1920/wiki/Client-side-Vs.-Server-side-Rendering:-What-to-choose-when%3F)
 
