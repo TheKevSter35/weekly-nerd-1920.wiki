@@ -42,3 +42,48 @@ Caching has become the need for the day now. To speed up heavy web applications,
 For a business website, optimizing it for search engines is essential. For example a metadata. With Client-side rendering the page is dynamic rendered with JS. his means the change of metadata from one page to another relies on JavaScript execution. You need an extra step to create metadata for each page.
 
 With Server-side rendering the complete page is compiled with the right metadata and sent to the front-end only after getting the final HTML content. This ensures the page metadata is always accurate irrespective of whether the crawler allows the use of JavaScript or not. This makes SSR a better solution to search-engine-optimized pages.
+
+
+## Pros and cons
+
+### Server-side rendering
+
+Pros
+* Beter SEO
+* Good for static websites
+* the First page load faster
+
+Cons
+* A lot requests are send
+* Less interactions  
+* long loading times for pages.
+
+
+### Client-side rendering
+
+Pros
+* Beter SEO
+* Pages load faster after the first load
+* JS libraries (for example React)
+
+Cons
+* First page load can be slow.
+* Use of external libary's 
+
+
+## Example RTW.
+
+while building My gaming quiz. I was looking for what the server should render and whay the client sould render. For Example The server will send a message to a the players that the game is starting and loads a img which the users have to guess. If the client typ the correct game then he gets a different message then al the other clients. He see (Fallout is correct) while the other clients sees (player 1 won this round). the second message is server side render because everyone will get it. 
+
+![](https://user-images.githubusercontent.com/43183768/81080010-90bfb700-8ef0-11ea-8d9d-7f906e3e16d6.png)
+
+[RTW](https://github.com/TheKevSter35/real-time-web-1920)
+
+
+## Example PWA
+For PWA i used dynamich content (gifs) to load on the page. So the user can search gifs. The gifs were Server-side rendering because of the use of a API. Only The downside for this is that the page load slower if your searching for high quality gifs. But incombination with server worker or a local storage the second load will be faster because the user already visited ones. i also enhancements the performance by using lighthouse (Google Audit). Ot load the site faster 
+
+[PWA](https://github.com/TheKevSter35/progressive-web-apps-1920)
+
+
+Source: https://dev.to/solutelabs/client-side-vs-server-side-rendering-what-to-choose-when-20od
