@@ -10,10 +10,12 @@
 
 ### Weekly nerd: Articles
 
-[ CSS: the cascade, specificity, and inheritance](https://github.com/TheKevSter35/weekly-nerd-1920/wiki/1.-Weekly-nerd--CSS:-the-cascade,-specificity,-and-inheritance)
-
 [Client side Vs. Server side Rendering: What to choose when?](https://github.com/TheKevSter35/weekly-nerd-1920/wiki/Client-side-Vs.-Server-side-Rendering:-What-to-choose-when%3F)
 
 [Service Worker](https://github.com/TheKevSter35/weekly-nerd-1920/wiki/Service-worker)
 
 [Web Design vs. Graphic Design](https://github.com/TheKevSter35/weekly-nerd-1920/wiki/Web-Design-vs.-Graphic-Design,-What%E2%80%99s-the-Difference%3F)
+
+### Notes
+
+[ CSS: the cascade, specificity, and inheritance](https://github.com/TheKevSter35/weekly-nerd-1920/wiki/1.-Weekly-nerd--CSS:-the-cascade,-specificity,-and-inheritance)
