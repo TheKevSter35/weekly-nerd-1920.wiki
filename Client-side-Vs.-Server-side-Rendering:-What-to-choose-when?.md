@@ -63,7 +63,6 @@ Cons
 ### Client-side rendering
 
 Pros
-* Beter SEO
 * Pages load faster after the first load
 * JS libraries (for example ReactJS or Node.js)
 
@@ -85,6 +84,7 @@ Building My gaming quiz. I was looking for what the server should render and wha
 For PWA. I used dynamic content (gifs) to load on the page. So the user can search all sort kind of gifs. The gifs were Server-side rendered because of the use of a API. Only The downside for this is that the page load slower if you're searching for high quality gifs. But in combination with server worker or a local storage the second load will be faster because the user already visited ones. I also enhancements the performance with lighthouse (Google Audit) to load the site faster.
 
 [Click here to see how i did that](https://github.com/TheKevSter35/progressive-web-apps-1920)
+
 
 
 Source: https://dev.to/solutelabs/client-side-vs-server-side-rendering-what-to-choose-when-20od
