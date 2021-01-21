@@ -86,5 +86,14 @@ For PWA. I used dynamic content (gifs) to load on the page. So the user can sear
 [Click here to see how i did that](https://github.com/TheKevSter35/progressive-web-apps-1920)
 
 
+## Conclusion: What to choose?
+
+What you gonna choose depends on which one is the right one for your project. 
+
+For example if you want to render dynamic content Then SSR is the better choice. Because a server normally resides on a machine with higher compute power and considerably higher networking speed. It can process a expected number of requests with 0 problems. As result fetching content on the server front becomes comparatively  faster  then a Client machine. Client machine have limited compute power. it will take some time for fetching and rendering the dynamic content on the client-side. 
+
+If you are creating a webapplication then CSR is the better choice. A web application involves a lot user interactions since the users performs data entry and generate reports for example application that can be used for Project managemen were the first load can be slow but after that the clicks don't take long compared with SSR were  a lot of request are send that increase the loading time .  
+
+But the final choose is ultimate yours. But consider every mentions factors. The wrong choice might cost redevelopmen of your project. The right choice might reduce your code management efforts in the future.
 
 Source: https://dev.to/solutelabs/client-side-vs-server-side-rendering-what-to-choose-when-20od
