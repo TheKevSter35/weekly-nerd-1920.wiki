@@ -15,6 +15,7 @@ But visual designers can make really cool visual stuff. And design one a lot fas
 ## Interaction
 
 But can you click on a paper. And if I click this what happened?. Interaction in your design makes the website also a lot better if it fits the case. Also, adding nonsense can make the user stay a lot long.
+## Functionality first design later
 
 Because we are using the web. Your website must work before designing everything. For example in the meesterproef me and my team focused first on the core idea and content before we design the website because that is the most important part of the website. The Designing part also takes a lot of time. But the designing was for my project also important. It can make or break your website. if it doesn't look great.
 
