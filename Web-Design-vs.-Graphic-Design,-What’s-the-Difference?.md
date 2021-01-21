@@ -18,7 +18,7 @@ But can you click on a paper. And if I click this what happened?. Interaction in
 
 Because we are using the web. Your website must work before designing everything. For example in the meesterproef me and my team focused first on the core idea and content before we design the website because that is the most important part of the website. The Designing part also takes a lot of time. But the designing was for my project also important. It can make or break your website. if it doesn't look great.
 
-So what is better Web Design or Graphic Design
+## So what is better Web Design or Graphic Design
 
 It depends. For me as a CMD student i have learned both even if my visual skills is not that great. But that helps me to be a better designer. It thinks they can learn from each other than you can make an amazing product.
 
