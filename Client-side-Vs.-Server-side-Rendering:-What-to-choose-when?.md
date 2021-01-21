@@ -94,6 +94,6 @@ For example if you want to render dynamic content Then SSR is the better choice.
 
 If you are creating a webapplication then CSR is the better choice. A web application involves a lot user interactions since the users performs data entry and generate reports for example application that can be used for Project managemen were the first load can be slow but after that the clicks don't take long compared with SSR were  a lot of request are send that increase the loading time .  
 
-But the final choose is ultimate yours. But consider every mentions factors. The wrong choice might cost redevelopmen of your project. The right choice might reduce your code management efforts in the future.
+But the final choose is ultimate yours. But consider every mentions factors. The wrong choice might cost redevelopment of your project. The right choice might reduce your code management efforts in the future.
 
 Source: https://dev.to/solutelabs/client-side-vs-server-side-rendering-what-to-choose-when-20od
