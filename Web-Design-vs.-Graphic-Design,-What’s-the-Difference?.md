@@ -27,7 +27,8 @@ The best way is make/design something. Test if it works the go on. The important
 
 
 ### source
-https://medium.com/mockplus/web-design-vs-graphic-design-whats-the-difference-4d96393fb5c9
-[https://github.com/TheKevSter35/css-to-the-rescue-1920](https://github.com/TheKevSter35/css-to-the-rescue-1920)
+Web Design vs. Graphic Design : https://medium.com/mockplus/web-design-vs-graphic-design-whats-the-difference-4d96393fb5c9
 
-[https://medium.com/@semicorpus/the-creative-developer-overview-of-a-key-job-in-french-big-tech-companies-9cbe30b51b#:~:text=The Creative Developer%2C having both,on looks and technical functionalities](https://medium.com/@semicorpus/the-creative-developer-overview-of-a-key-job-in-french-big-tech-companies-9cbe30b51b#:~:text=The%20Creative%20Developer%2C%20having%20both,on%20looks%20and%20technical%20functionalities).
+Creative Developer: [https://medium.com/@semicorpus/the-creative-developer-overview-of-a-key-job-in-french-big-tech-companies-9cbe30b51b#:~:text=The Creative Developer%2C having both,on looks and technical functionalities](https://medium.com/@semicorpus/the-creative-developer-overview-of-a-key-job-in-french-big-tech-companies-9cbe30b51b#:~:text=The%20Creative%20Developer%2C%20having%20both,on%20looks%20and%20technical%20functionalities).
+
+My CTTR project [https://github.com/TheKevSter35/css-to-the-rescue-1920](https://github.com/TheKevSter35/css-to-the-rescue-1920)
