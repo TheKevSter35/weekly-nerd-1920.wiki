@@ -86,14 +86,14 @@ For PWA. I used dynamic content (gifs) to load on the page. So the user can sear
 [Click here to see how i did that](https://github.com/TheKevSter35/progressive-web-apps-1920)
 
 
-## Conclusion: What to choose?
+## So what to choose?
 
 What you gonna choose depends on which one is the right one for your project. 
 
-For example if you want to render dynamic content Then SSR is the better choice. Because it is connected with a server that has  higher compute power and higher networking speed. It can process a expected number of requests with 0 problems. As result fetching content on the server front becomes faster then a Client machine. Client machine have limited compute power. it will take some time for fetching and rendering the dynamic content on the client-side. 
+For example if you want to render dynamic content Then SSR is the better choice. Because it is connected with a server normally resides on a machine with higher compute power and considerably higher networking speed. It can process a expected number of requests with 0 problems. As result fetching content on the server front becomes comparatively  faster  then a Client machine. Client machine (mostly) have limited compute power. it will take some time for fetching and rendering the dynamic content on the client-side. 
 
-If you are creating a web application then CSR is the better choice. A web application involves a lot user interactions since the users performs data entry and generate reports for example application that can be used for Project management were the first load can be slow but after that the clicks don't take long compared with SSR were  a lot of request are send that increase the loading time.
+If you are creating a web application then CSR is the better choice. A web application involves a lot user interactions since the users performs data entry and generate reports for example application that can be used for Project management were the first load can be slow but after that the clicks don't take long compared with SSR were a lot of request are send that increase the loading time.
 
-But the final choose is ultimate yours. But consider every mentions factors. The wrong choice might cost redevelopment of your project. The right choice might reduce your code management efforts in the future.
+But consider every mention factors. The wrong choice might cost redevelopment of your project and that result to extra working time what nobody wants. The right choice might reduce your code management efforts in the future. So choosing the right one can be a important step during your a project.
 
 Source: https://dev.to/solutelabs/client-side-vs-server-side-rendering-what-to-choose-when-20od
