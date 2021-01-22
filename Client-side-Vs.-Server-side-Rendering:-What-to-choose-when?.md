@@ -90,7 +90,7 @@ For PWA. I used dynamic content (gifs) to load on the page. So the user can sear
 
 What you gonna choose depends on which one is the right one for your project. 
 
-For example if you want to render dynamic content Then SSR is the better choice. Because it is connected with a server normally resides on a machine with higher compute power and considerably higher networking speed. It can process a expected number of requests with 0 problems. As result fetching content on the server front becomes comparatively  faster  then a Client machine. Client machine (mostly) have limited compute power. it will take some time for fetching and rendering the dynamic content on the client-side. 
+For example if your website involves repeated dynamic content rendering Then SSR is the better choice. A Server machine has high compute power and fast networking speed. It can process a  number of requests for processing. As result fetching content on the server front becomes faster  then a Client machine. Client machine have limited compute power. it will take some time for fetching and rendering the dynamic content on the client-side. This means that the time to render content will be longer, 
 
 If you are creating a web application then CSR is the better choice. A web application involves a lot user interactions since the users performs data entry and generate reports for example application that can be used for Project management were the first load can be slow but after that the clicks don't take long compared with SSR were a lot of request are send that increase the loading time.
 
