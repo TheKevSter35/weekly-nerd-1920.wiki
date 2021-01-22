@@ -19,11 +19,25 @@ But can you click on a paper. And if I click this what happened?. Interaction in
 
 Because we are using the web. Your website must work before designing everything. For example in the meesterproef me and my team focused first on the core idea and content before we design the website because that is the most important part of the website. The Designing part also takes a lot of time. But the designing was for my project also important. It can make or break your website. if it doesn't look great.
 
-## So what is better Web Design or Graphic Design
+## But does this hybrid replace a Front-end developer and a web designer?
 
-It depends. For me as a CMD student i have learned both even if my visual skills is not that great. But that helps me to be a better designer. It thinks they can learn from each other than you can make an amazing product.
+For web designers: Creative Developers do a part of what Web-Designers used to do, but is created it to define more accurately the limited scope of roles in big projects.
+
+for Front-end developers. personally I don't think so. a Front-end developer has way more technological knowledge and code skills then a Creative Developer. 
+
+## So what am I?
+
+I see myself more as a Front-end designer. Because I love making apps/websites with code. But I also like designing them before I build them because I have a focus on what I'm building. even if my Graphical skills aren't that great. it helps me to be a better designer overall.  
+
+The best way is make/design something. Test if it works the go on. The important part from this your user can interact with your product with little to no problems. Then you can see if your flow is good or not. 
+
+Also try to take risk. I made a lot of thinks during this minor. For example the course CTTR I made something that I never created before.  The teachers loved it and they gave me a 9 which is a grade I never thought I will get.  
 
 The best way is make/design something. Test if it works the go on. The important part from this your user can interact with your product with little to no problems. Then you can see if your flow is good or not.
+
+### So what is better
+
+I think it depends on the project but designers can learn from each other to make one great project. And with rise of Creative Developers it is possible to have the knowledge of both sides and also guide designers to make the right choose.
 
 
 ### source
